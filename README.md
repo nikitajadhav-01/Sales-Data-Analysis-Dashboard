@@ -78,6 +78,9 @@ The dataset contains sales information with columns such as:
 - `app.py` — Streamlit Dashboard
 - `README.md` — Project Documentation
 - `requirements.txt` — Required Libraries
+## Live Demo
+
+[Click Here to View Live Dashboard](https://nikitajadhav-01-sales-data-analysis-dashboard-app-q5smwc.streamlit.app/)
 
 ## Author
 Data Science Project — Sales Data Analysis
